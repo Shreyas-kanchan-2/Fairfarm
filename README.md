@@ -1,4 +1,4 @@
-# FairFarm (Agrisell)
+# FairFarm 
 > Direct Market Access Platform for Marginal Farmers
 
 FairFarm removes predatory middlemen by connecting marginal farmers directly with retailers, hotels, and wholesalers. It features automated NetProfit offer ranking, shared transport pooling, and multilingual voice access.
